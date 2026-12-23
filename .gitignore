@@ -1,0 +1,11 @@
+data/
+__pycache__/
+*.class
+tce_out/
+tests/toy/
+.ipynb_checkpoints/
+*.ttl
+!sample/*.ttl
+mutantbench_flat.csv
+tools/
+*.jar
